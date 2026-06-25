@@ -1,0 +1,23 @@
+{
+  "name": "webgpu-llm",
+  "version": "2.0.0",
+  "description": "Gemma 4 E2B WebGPU with Three.js visualization",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.1.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@types/three": "^0.184.0",
+    "three": "^0.184.0"
+  }
+}
